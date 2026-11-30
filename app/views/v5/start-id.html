@@ -12,26 +12,25 @@
           Check funding eligibility and register for a professional development course
         </h1>
 
-        <p>	Use this service to check if you’re eligible for funding and register for one of the following qualifications: </p>
+        <p>Use this service to check if you’re eligible for funding and register for a: </p>
         <ul class="govuk-list govuk-list--bullet">
-          <li>National Professional Development (NPD) </li>
-          <li>National Professional Qualification Advanced (NPQA) </li>
+          <li>National Professional Development (NPD) course</li>
           <li>National Professional Qualification (NPQ)</li>
+          <li>National Professional Qualification Advanced (NPQA) course </li>
         </ul>
-        <p><a href="gov-uk-guidance/list-of-courses.html">See all courses</a></p>
+        <p>If you're not sure which course you want to take, you can: </p>
+        <ul class="govuk-list govuk-list--bullet">
+          <li><a href="gov-uk-guidance/list-of-courses.html">find professional development courses for teachers and leaders</a></li>
+          <li><a href="gov-uk-guidance/course-types.html">understand the different course types</a></li>
+        </ul>
 
-        <h2 class="govuk-heading-l">Check if you're eligible for funding</h2>
-        <p>You can check if you’re eligible for funding before you register. You do not need to sign in to do this.</p>
-        <p>If you’re not eligible for funding, you can choose to 
-        <a href="#">pay for the course another way</a>. This is also known as self-funding.</p>
-        {{ govukButton({
-          text: "Check eligibility for funding",
-          href: "route-course",
-          isStartButton: true
-        }) }}
+        <h2 class="govuk-heading-l">Check eligibility and register</h2>
+        <p>You’ll first answer some questions to check if you’re eligible for funding. </p>
+        <p>If you’re eligible, you can continue to register for your funded course. If you’re not eligible for funding, you can continue and choose to pay for the course another way.</p>
+        <p>If you leave before completing your registration, you can come back later. You’ll need to check your eligibility again before you continue. </p>
 
-        <h2 class="govuk-heading-l govuk-!-margin-top-4">Register for a professional development course </h2>
-        <p>If you have already checked your eligibility and have come back to register you'll need to re-answer the eligibility questions.</p>
+        <h2 class="govuk-heading-m govuk-!-margin-top-4">Before you start </h2>
+        <p>To check eligibility, you do not need to sign in.</p>
         <p>To register, you need to sign in with GOV.UK One Login – you can create an account if you do not already have one.</p>
         <p>You'll need:</p>
         <ul class="govuk-list govuk-list--bullet">
@@ -39,32 +38,24 @@
         </ul>
         <p>You may also need:</p>
         <ul class="govuk-list govuk-list--bullet">
-          <li>your <strong>physical passport</strong> to prove your identity </li>
-          <li>your <strong>National Insurance number</strong> or teacher reference number (TRN)</li>
+          <li>your <strong>physical passport</strong> or <strong>driving license</strong> to prove your identity </li>
+          <li>your <strong>National Insurance number</strong> or <strong>teacher reference number</strong> (TRN)</li>
         </ul>
 
         <p>By continuing, you agree to our <a href="https://www.gov.uk/government/publications/privacy-information-education-providers-workforce-including-teachers/privacy-information-education-providers-workforce-including-teachers">privacy notice</a>.</p>
 
         {{ govukButton({
-          text: "Check eligibility and continue to register",
+          text: "Check eligibility and register",
           href: "route-course",
           isStartButton: true
         }) }}
-
-        <form class="form" action="choose-course" method="post">
-          <input type="hidden" name="selffund" value="self-fund">
-          <input type="hidden" name="eligibilityoutcome" value="notfunded">
-          {{ govukButton({
-            text: "I am paying for the course another way",
-            classes: "button-as-link govuk-link govuk-!-margin-top-2"
-          }) }}
-        </form>
+        <p><a href="route-self-fund">I am paying for the course another way</a></p>
 
         <h2 class="govuk-heading-l govuk-!-margin-top-3">Already registered?</h2>
         <p>Sign in to:</p>   
         <ul class="govuk-list govuk-list--bullet">
           <li>check the status of your registration </li>
-          <li>change your training provider (only available for some courses) </li>
+          <li>change your training provider (only available for NPD and NPQA courses) </li>
         </ul>     
 
         {{ govukButton({

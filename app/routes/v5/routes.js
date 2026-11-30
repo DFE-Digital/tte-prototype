@@ -152,6 +152,14 @@ module.exports = router => {
 // Registration flow  
 // ------------
 
+  // Choose self-fund 
+  router.get(v + 'route-self-fund', (req, res) => {
+    const data = req.session.data
+    data.selffund = 'self-fund'
+    data.eligibilityoutcome = 'notfunded'
+    res.redirect(v + 'route-course')
+  })
+
   // Pre-select course if come from course page 
   router.get(v + 'send-leader', (req, res) => {
     const data = req.session.data
@@ -161,13 +169,79 @@ module.exports = router => {
 
   router.get(v + 'send-teacher', (req, res) => {
     const data = req.session.data
-    data.choosette = 'Embedding inclusive practice'
+    data.choosette = 'Embedding inclusive practice for teachers'
     res.redirect(v + 'start-id')
   })
 
   router.get(v + 'reception', (req, res) => {
     const data = req.session.data
     data.choosette = 'Excellence in reception teaching'
+    res.redirect(v + 'start-id')
+  })
+
+  router.get(v + 'primary-maths', (req, res) => {
+    const data = req.session.data
+    data.choosette = 'Leading primary mathematics'
+    res.redirect(v + 'start-id')
+  })
+
+  router.get(v + 'behaviour-culture', (req, res) => {
+    const data = req.session.data
+    data.choosette = 'Leading behaviour and culture'
+    res.redirect(v + 'start-id')
+  })
+
+  router.get(v + 'early-years', (req, res) => {
+    const data = req.session.data
+    data.choosette = 'Early years leadership'
+    res.redirect(v + 'start-id')
+  })
+
+  router.get(v + 'ehco', (req, res) => {
+    const data = req.session.data
+    data.choosette = 'Early headship coaching offer'
+    res.redirect(v + 'start-id')
+  })
+
+  router.get(v + 'executive-leadership', (req, res) => {
+    const data = req.session.data
+    data.choosette = 'Executive leadership'
+    res.redirect(v + 'start-id')
+  })
+  
+  router.get(v + 'headhip', (req, res) => {
+    const data = req.session.data
+    data.choosette = 'Headship'
+    res.redirect(v + 'start-id')
+  })
+  
+  router.get(v + 'literacy', (req, res) => {
+    const data = req.session.data
+    data.choosette = 'Leading literacy'
+    res.redirect(v + 'start-id')
+  })
+
+  router.get(v + 'senco', (req, res) => {
+    const data = req.session.data
+    data.choosette = 'SENCO NPQ'
+    res.redirect(v + 'start-id')
+  })
+
+  router.get(v + 'senior-leadership', (req, res) => {
+    const data = req.session.data
+    data.choosette = 'Senior leadership'
+    res.redirect(v + 'start-id')
+  })
+
+  router.get(v + 'teacher-development', (req, res) => {
+    const data = req.session.data
+    data.choosette = 'Leading teacher development'
+    res.redirect(v + 'start-id')
+  })
+
+  router.get(v + 'teaching', (req, res) => {
+    const data = req.session.data
+    data.choosette = 'Leading teaching'
     res.redirect(v + 'start-id')
   })
 
@@ -204,7 +278,7 @@ module.exports = router => {
         res.redirect(v + 'overseas')
       }
     } else {
-      res.redirect(v + 'what-setting')
+      res.redirect(v + 'which-school')
     }
   })
 
