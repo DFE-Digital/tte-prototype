@@ -2,7 +2,7 @@
 
 {% block subject %}
   <div class="govuk-!-padding-top-6 govuk-!-margin-bottom-2 govuk-!-padding-left-6">
-    <p>You've registered for {{ data['choosette'] or "Embedding inclusive practice" }} {{ data['tte-programme-name-acronym'] }} – next steps</p>
+    <p>You've registered for {{ data['choosette'] or "Embedding inclusive practice for teachers" }} {{ data['tte-programme-name-acronym'] }} – next steps</p>
   </div>
 {% endblock %}
 
@@ -21,7 +21,7 @@
 
         <h2>Training course details </h2>
         <ul class="govuk-list">
-          <li><strong>Course name:</strong> {{ data['choosette'] or "Embedding inclusive practice" }} {{ data['tte-programme-name-acronym'] }} </li>
+          <li><strong>Course name:</strong> {{ data['choosette'] or "Embedding inclusive practice for teachers" }} {{ data['tte-programme-name-acronym'] }} </li>
           <li><strong>Training provider:</strong> {{ data['provider'] or "Cedar trust" }}</li>
           <li><strong>Course start date:</strong> {{ data['startdate'] or "October 2027" }}</li>
           <li><strong>Funding eligibility:</strong> Eligible</li>
@@ -33,7 +33,10 @@
         <p>Your place on the course will not be confirmed until your provider application is submitted. You do not need to do this straight away but places are limited, so we recommend you complete it as soon as it possible.</p>
 
         <h2>Get help</h2>
-        <p>Email continuing-professional-development@digital.education.gov.uk</p>
+        <h3 class="govuk-heading-s govuk-!-margin-bottom-2">Questions about your course </h3>
+        <p>Contact your training provider if you have a question about your course, including course dates.</p>
+        <h3 class="govuk-heading-s govuk-!-margin-bottom-2">Questions about the registration service</h3>
+        <p>Email <a href="">continuing-professional-development@digital.education.gov.uk</a></p>
         <p>Regards,</p>
         <p>The Teacher Continuing Professional Development team</p>
           

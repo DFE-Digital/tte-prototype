@@ -14,15 +14,9 @@
   {% block header %}
     {% block subject %} 
     {% endblock %}
-    <header class="govuk-header" data-module="govuk-header" data-govuk-header-init>
-      <div class="govuk-header__container govuk-width-container">
-      <div class="govuk-header__content header__content-unbranded">
-        <a href="" class="govuk-header__link govuk-header__service-name">
-          GOV.UK
-        </a>
-      </div>
-      </div>
-    </header>
+    {{ govukHeader({
+        homepageUrl: ""
+      }) }}
   {% endblock %}
 
   {% block footer %}
