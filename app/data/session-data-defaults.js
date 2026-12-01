@@ -20,7 +20,7 @@ Example usage:
 module.exports = {
 
   'dia': 'GOV.UK One login account',
-  'tte-combined-name': 'Professional development for teachers and education leaders',
+  'tte-combined-name': 'Professional development courses for teachers and leaders',
   'tte-programme-name-with-acronym': 'National Professional Development (NPD)',
   'tte-programme-name': 'National Professional Development',
   'tte-programme-name-acronym': 'NPD',
