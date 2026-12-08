@@ -1,0 +1,34 @@
+{
+  "_comment": "Documented using Lucid for VS Code: https://marketplace.visualstudio.com/items?itemName=LucidSoftware.lucidforvscode",
+  "schemaVersion": 2,
+  "diagrams": [
+    {
+      "documentId": "e38c71c8-377a-473c-b01e-67950504197b",
+      "title": "VS code test",
+      "pages": [
+        {
+          "id": "0_0",
+          "title": "Page 1"
+        }
+      ],
+      "artifacts": [
+        {
+          "fileName": "vs_code_test_e38c71c8-377a-473c-b01e-67950504197b_0_0.png",
+          "format": "png",
+          "scope": {
+            "type": "page",
+            "pageId": "0_0"
+          },
+          "actionHistoryLength": 637,
+          "exportOptions": {
+            "crop": {
+              "type": "content"
+            },
+            "dpi": 160,
+            "includePageFill": true
+          }
+        }
+      ]
+    }
+  ]
+}
